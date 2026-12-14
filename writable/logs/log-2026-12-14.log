@@ -1,0 +1,253 @@
+CRITICAL - 2026-12-14 07:03:14 --> ErrorException: Namespace declaration statement has to be the very first statement or after any declare call in the script
+[Method: GET, Route: /]
+in APPPATH\Controllers\Portfolio.php on line 4.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-14 09:42:55 --> ErrorException: Namespace declaration statement has to be the very first statement or after any declare call in the script
+[Method: GET, Route: portfolio]
+in APPPATH\Controllers\Portfolio.php on line 4.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-14 09:50:31 --> Error: Class "App\Controllers\BaseController" not found
+[Method: CLI, Route: routes]
+in APPPATH\Controllers\Portfolio.php on line 5.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(338): include_once()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(318): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Controllers\\Portfolio.php')
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(294): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Portfolio')
+ 4 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Portfolio')
+ 5 SYSTEMPATH\Router\Router.php(790): class_exists('\\App\\Controllers\\Portfolio')
+ 6 SYSTEMPATH\Router\Router.php(226): CodeIgniter\Router\Router->processRouteAttributes()
+ 7 SYSTEMPATH\Commands\Utilities\Routes\FilterFinder.php(42): CodeIgniter\Router\Router->handle('/')
+ 8 SYSTEMPATH\Commands\Utilities\Routes\FilterFinder.php(58): CodeIgniter\Commands\Utilities\Routes\FilterFinder->getRouteFilters('/')
+ 9 SYSTEMPATH\Commands\Utilities\Routes\FilterCollector.php(76): CodeIgniter\Commands\Utilities\Routes\FilterFinder->find('/')
+10 SYSTEMPATH\Commands\Utilities\Routes.php(120): CodeIgniter\Commands\Utilities\Routes\FilterCollector->get('GET', '/')
+11 SYSTEMPATH\CLI\Commands.php(72): CodeIgniter\Commands\Utilities\Routes->run([])
+12 SYSTEMPATH\CLI\Console.php(45): CodeIgniter\CLI\Commands->run('routes', [])
+13 SYSTEMPATH\Boot.php(444): CodeIgniter\CLI\Console->run()
+14 SYSTEMPATH\Boot.php(166): CodeIgniter\Boot::runCommand(Object(CodeIgniter\CLI\Console))
+15 ROOTPATH\spark(87): CodeIgniter\Boot::bootSpark(Object(Config\Paths))
+CRITICAL - 2026-12-14 09:54:55 --> ErrorException: Undefined variable $members
+[Method: GET, Route: portfolio]
+in APPPATH\Views\portfolio.php on line 60.
+ 1 APPPATH\Views\portfolio.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $members', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php', 60)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(9): view('portfolio')
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-14 09:55:23 --> ErrorException: Undefined variable $members
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio.php on line 60.
+ 1 APPPATH\Views\portfolio.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $members', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php', 60)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(9): view('portfolio')
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-14 10:02:15 --> ErrorException: Undefined variable $members
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio.php on line 60.
+ 1 APPPATH\Views\portfolio.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $members', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php', 60)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(9): view('portfolio')
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-14 10:26:25 --> ErrorException: Namespace declaration statement has to be the very first statement or after any declare call in the script
+[Method: GET, Route: /]
+in APPPATH\Controllers\Portfolio.php on line 4.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-14 10:35:00 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio.php on line 70.
+ 1 APPPATH\Views\portfolio.php(70): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php', 70)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(89): view('portfolio', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-14 10:35:01 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio.php on line 70.
+ 1 APPPATH\Views\portfolio.php(70): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php', 70)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio', [], true)
+ 5 APPPATH\Controllers\Portfolio.php(89): view('portfolio', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 7 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-14 10:47:23 --> TypeError: Unsupported operand types: string + int
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio.php on line 116.
+ 1 SYSTEMPATH\View\View.php(238): include()
+ 2 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio', [], true)
+ 4 APPPATH\Controllers\Portfolio.php(89): view('portfolio', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 6 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 7 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-14 10:49:28 --> TypeError: Unsupported operand types: string + int
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio.php on line 116.
+ 1 SYSTEMPATH\View\View.php(238): include()
+ 2 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio', [], true)
+ 4 APPPATH\Controllers\Portfolio.php(89): view('portfolio', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Portfolio->index()
+ 6 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Portfolio))
+ 7 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:21:34 --> ErrorException: Namespace declaration statement has to be the very first statement or after any declare call in the script
+[Method: GET, Route: /]
+in APPPATH\Controllers\Portfolio.php on line 4.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2026-12-14 14:30:36 --> ErrorException: Undefined variable $members
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio.php on line 154.
+ 1 APPPATH\Views\portfolio.php(154): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $members', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php', 154)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio', [], true)
+ 5 APPPATH\Config\Routes.php(11): view('portfolio')
+ 6 SYSTEMPATH\CodeIgniter.php(893): CodeIgniter\Router\RouteCollection::{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(501): CodeIgniter\CodeIgniter->startController()
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:30:39 --> ErrorException: Undefined variable $members
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio.php on line 154.
+ 1 APPPATH\Views\portfolio.php(154): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $members', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php', 154)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio', [], true)
+ 5 APPPATH\Config\Routes.php(11): view('portfolio')
+ 6 SYSTEMPATH\CodeIgniter.php(893): CodeIgniter\Router\RouteCollection::{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(501): CodeIgniter\CodeIgniter->startController()
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:30:43 --> ErrorException: Undefined variable $members
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio.php on line 154.
+ 1 APPPATH\Views\portfolio.php(154): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $members', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php', 154)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio', [], true)
+ 5 APPPATH\Config\Routes.php(11): view('portfolio')
+ 6 SYSTEMPATH\CodeIgniter.php(893): CodeIgniter\Router\RouteCollection::{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(501): CodeIgniter\CodeIgniter->startController()
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:31:46 --> ErrorException: Undefined variable $members
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio.php on line 154.
+ 1 APPPATH\Views\portfolio.php(154): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $members', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php', 154)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio', [], true)
+ 5 APPPATH\Config\Routes.php(11): view('portfolio')
+ 6 SYSTEMPATH\CodeIgniter.php(893): CodeIgniter\Router\RouteCollection::{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(501): CodeIgniter\CodeIgniter->startController()
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:35:26 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio.php on line 158.
+ 1 APPPATH\Views\portfolio.php(158): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php', 158)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio', [], true)
+ 5 APPPATH\Config\Routes.php(25): view('portfolio', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(893): CodeIgniter\Router\RouteCollection::{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(501): CodeIgniter\CodeIgniter->startController()
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:41:57 --> ErrorException: Undefined array key "initials"
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio.php on line 161.
+ 1 APPPATH\Views\portfolio.php(161): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "initials"', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php', 161)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio', [], true)
+ 5 APPPATH\Config\Routes.php(28): view('portfolio', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(893): CodeIgniter\Router\RouteCollection::{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(501): CodeIgniter\CodeIgniter->startController()
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:45:38 --> ErrorException: Undefined array key "nickname"
+[Method: GET, Route: /]
+in APPPATH\Views\portfolio.php on line 204.
+ 1 APPPATH\Views\portfolio.php(204): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "nickname"', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php', 204)
+ 2 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\portfolio.php')
+ 3 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('portfolio', [], true)
+ 5 APPPATH\Config\Routes.php(64): view('portfolio', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(893): CodeIgniter\Router\RouteCollection::{closure}()
+ 7 SYSTEMPATH\CodeIgniter.php(501): CodeIgniter\CodeIgniter->startController()
+ 8 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-12-14 14:48:19 --> ErrorException: Undefined variable $projects
+[Method: GET, Route: /]
+in APPPATH\Config\Routes.php on line 55.
+ 1 APPPATH\Config\Routes.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $projects', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Config\\Routes.php', 55)
+ 2 SYSTEMPATH\CodeIgniter.php(893): CodeIgniter\Router\RouteCollection::{closure}()
+ 3 SYSTEMPATH\CodeIgniter.php(501): CodeIgniter\CodeIgniter->startController()
+ 4 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
