@@ -1,0 +1,96 @@
+CRITICAL - 2026-11-25 06:44:13 --> ErrorException: include(includes/head.php): Failed to open stream: No such file or directory
+[Method: GET, Route: index]
+in APPPATH\Views\index.php on line 3.
+ 1 APPPATH\Views\index.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(includes/head.php): Failed to open stream: No such file or directory', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\index.php', 3)
+ 2 APPPATH\Views\index.php(3): include()
+ 3 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\index.php')
+ 4 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 6 APPPATH\Controllers\Admin.php(9): view('index')
+ 7 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-11-25 06:44:18 --> ErrorException: include(includes/head.php): Failed to open stream: No such file or directory
+[Method: GET, Route: index]
+in APPPATH\Views\index.php on line 3.
+ 1 APPPATH\Views\index.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(includes/head.php): Failed to open stream: No such file or directory', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\index.php', 3)
+ 2 APPPATH\Views\index.php(3): include()
+ 3 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\index.php')
+ 4 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 6 APPPATH\Controllers\Admin.php(9): view('index')
+ 7 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-11-25 06:47:25 --> ErrorException: include(includes/head.php): Failed to open stream: No such file or directory
+[Method: GET, Route: index]
+in APPPATH\Views\index.php on line 3.
+ 1 APPPATH\Views\index.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(includes/head.php): Failed to open stream: No such file or directory', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\index.php', 3)
+ 2 APPPATH\Views\index.php(3): include()
+ 3 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\index.php')
+ 4 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 6 APPPATH\Controllers\Admin.php(9): view('index')
+ 7 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-11-25 06:48:35 --> ErrorException: include(includes/head.php): Failed to open stream: No such file or directory
+[Method: GET, Route: index]
+in APPPATH\Views\index.php on line 3.
+ 1 APPPATH\Views\index.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(includes/head.php): Failed to open stream: No such file or directory', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\index.php', 3)
+ 2 APPPATH\Views\index.php(3): include()
+ 3 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\index.php')
+ 4 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 6 APPPATH\Controllers\Admin.php(9): view('index')
+ 7 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-11-25 06:55:43 --> ErrorException: include(includes/head.php): Failed to open stream: No such file or directory
+[Method: GET, Route: index]
+in APPPATH\Views\index.php on line 3.
+ 1 APPPATH\Views\index.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(includes/head.php): Failed to open stream: No such file or directory', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\index.php', 3)
+ 2 APPPATH\Views\index.php(3): include()
+ 3 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\index.php')
+ 4 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 6 APPPATH\Controllers\Admin.php(9): view('index')
+ 7 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
+CRITICAL - 2026-11-25 06:55:52 --> ErrorException: include(includes/head.php): Failed to open stream: No such file or directory
+[Method: GET, Route: index]
+in APPPATH\Views\index.php on line 3.
+ 1 APPPATH\Views\index.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'include(includes/head.php): Failed to open stream: No such file or directory', 'C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\index.php', 3)
+ 2 APPPATH\Views\index.php(3): include()
+ 3 SYSTEMPATH\View\View.php(238): include('C:\\Users\\Administrator\\Downloads\\ci4\\app\\Views\\index.php')
+ 4 SYSTEMPATH\View\View.php(241): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 5 SYSTEMPATH\Common.php(1268): CodeIgniter\View\View->render('index', [], true)
+ 6 APPPATH\Controllers\Admin.php(9): view('index')
+ 7 SYSTEMPATH\CodeIgniter.php(972): App\Controllers\Admin->index()
+ 8 SYSTEMPATH\CodeIgniter.php(518): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin))
+ 9 SYSTEMPATH\CodeIgniter.php(361): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\Administrator\\Downloads\\ci4\\public\\index.php')
